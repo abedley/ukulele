@@ -9,6 +9,10 @@ A small static web app (`index.html` + `css/` + `js/`, no build step, no depende
 
 The owner's main device is an **iPhone 13 Pro** (390×844 CSS px). Phone layout is a first-class requirement, not an afterthought.
 
+## Git workflow
+
+Always commit and push directly to `main`. Don't create feature branches or pull requests unless asked.
+
 ## Layout
 
 ```
