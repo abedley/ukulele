@@ -78,4 +78,4 @@ The e2e test overrides `navigator.mediaDevices.getUserMedia` with synthesized st
 
 ## Hosting
 
-Any static https host works (GitHub Pages, Netlify, Cloudflare Pages). Serving over https is what makes the mic work on iPhone.
+Live at **https://abedley.github.io/ukulele/** via GitHub Pages. `.github/workflows/pages.yml` runs the chord-detector test and then deploys `index.html`, `css/` and `js/` on every push to `main`. The repo's Settings → Pages → Source must be set to **GitHub Actions**. Serving over https is what makes the mic work on iPhone. Any other static https host (Netlify, Cloudflare Pages) also works.
