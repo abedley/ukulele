@@ -1,4 +1,4 @@
-// Song content. Everything here must be public domain or traditional.
+// Song content.
 //
 // SHAPES: fret per string in G C E A order (0 = open).
 // SONGS lines use a ChordPro-like syntax: "[Chord/beats]lyric". Every chord used must be in SHAPES.
