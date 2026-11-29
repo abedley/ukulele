@@ -1,8 +1,8 @@
 # Ukulele tuner + song coach
 
-A one-file web app: a microphone tuner with reference tones, and a song coach that listens for your chords in two modes, "wait for me" and "keep tempo".
+A small static web app (no build step): a microphone tuner with reference tones, and a song coach that listens for your chords in two modes, "wait for me" and "keep tempo".
 
-**Use it:** open `index.html` in a desktop browser, or host the folder on any https static host (GitHub Pages, Netlify, Cloudflare Pages) and open that link in Safari on iPhone. The mic only works over https or from a local file on desktop.
+**Use it:** open `index.html` in a desktop browser, or host the whole folder (`index.html`, `css/`, `js/`) on any https static host (GitHub Pages, Netlify, Cloudflare Pages) and open that link in Safari on iPhone. The mic only works over https or from a local file on desktop.
 
 **Tests:**
 

@@ -1,9 +1,8 @@
-// Unit test for the chord detector. Extracts the /*DSP*/ ... /*END DSP*/ block from index.html,
+// Unit test for the chord detector. Loads js/dsp.js (pure, DOM-free) into Node,
 // synthesizes ukulele strums for every chord shape and checks each is recognized with no false positives.
 // Run: node tests/chord-detector.test.js
 const fs=require("fs"),path=require("path");
-const html=fs.readFileSync(path.join(__dirname,"..","index.html"),"utf8");
-const dsp=html.slice(html.indexOf("/*DSP*/"),html.indexOf("/*END DSP*/"));
+const dsp=fs.readFileSync(path.join(__dirname,"..","js","dsp.js"),"utf8");
 const D=new Function(dsp+";return{chroma,scoreAll,bestOf,accepts,CIDX}")();
 const SH={C:[0,0,0,3],C7:[0,0,0,1],F:[2,0,1,0],G:[0,2,3,2],G7:[0,2,1,2],Am:[2,0,0,0],Dm:[2,2,1,0],Em:[0,4,3,2],A7:[0,1,0,0],D7:[2,2,2,3],D:[2,2,2,0],A:[2,1,0,0],Bb:[3,2,1,1],E7:[1,2,0,2]};
 const OPEN=[67,60,64,69],sr=48000;
