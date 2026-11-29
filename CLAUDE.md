@@ -74,7 +74,6 @@ The e2e test overrides `navigator.mediaDevices.getUserMedia` with synthesized st
 - No input-latency calibration. Tempo mode assumes roughly zero mic latency; a "tap along to calibrate" step would help on iPhone.
 - Songs assume standard tuning, and the chord list covers only major, minor and 7th chords.
 - Possible additions: more public-domain songs, strumming patterns, PWA manifest and offline support, per-song progress saved in `localStorage` (wrap it in try/catch the way `store` does).
-- Song content must stay **public domain or traditional**. Do not add copyrighted lyrics.
 
 ## Hosting
 
